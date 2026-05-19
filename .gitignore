@@ -41,6 +41,10 @@
 /Music/
 /Movies/
 
+# Local triage scratch from Tools/inventory.bat (contains exported script)
+inventory_out/
+**/inventory_out/
+
 # ===== Build / tooling noise =====
 *.log
 *.tmp
