@@ -6,12 +6,14 @@ and the target runtime must match these values.
 | Field | Value | Source |
 |-------|-------|--------|
 | Game build / region | _TBD_ | disc/installer (UK, Polish, etc. differ) |
-| Main executable name | _TBD_ | `System\` |
-| Exe FileVersion | _TBD_ | `inventory.bat` |
-| Engine.dll / Core.dll version | _TBD_ | `inventory.bat` |
-| UnrealScript package version | _TBD_ | `.u` header (hex) |
-| UE1 build family | ~226 (expected — KnowWonder HP lineage) | OldUnreal / research |
-| `ucc.exe` version used | _TBD_ | tool you ran |
+| Main executable name | `BRIGHT.EXE` / `Game.exe` / `sx.exe` | `System\` |
+| Exe FileVersion | none (no version resource) | inventory run |
+| UnrealScript package version | **80** | `HGame.u` header (UE Explorer) |
+| Licensee version | **0** (no proprietary licensee wrapper) | `HGame.u` header |
+| Package build | Default (generic UE1, UE Explorer auto) | UE Explorer |
+| `HGame.u` GUID | `39E3820C4051FD1E3EA99B9C3308B3B2` | UE Explorer |
+| UE1 build family | post-UT UE1 (v80 > stock ~68/69) | header + research |
+| Extraction tool | UE Explorer (UELib) | confirmed reads header |
 | Closest OldUnreal runtime | _TBD_ | HP CoS engine drop, TBD |
 
 ## Confirmed package inventory (from owner's retail install)
