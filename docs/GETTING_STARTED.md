@@ -25,6 +25,11 @@ From your owned install, record (in `docs/ENGINE.md` — create it):
 Why: every tool and the target runtime must match this build. Wrong version =
 nothing loads.
 
+> **Update:** the owner's retail install ships **no `ucc.exe`**, and the
+> package inventory is already known (`docs/ENGINE.md`). Steps 1–2 below are
+> superseded — use **UE Explorer (UELib)** per `Tools/README.md` instead of
+> `ucc batchexport`. Step 3 onward still applies.
+
 ## 2. Set up extraction tooling
 
 Document exact versions in `Tools/README.md`. Candidate tools:

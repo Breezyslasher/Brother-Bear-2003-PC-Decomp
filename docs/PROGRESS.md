@@ -5,12 +5,22 @@ after running `Tools/inventory.bat`. One PR per package/class-group.
 
 Legend: ☐ todo · ◐ in progress · ☑ done
 
+Script state TBD for all — first inventory run had no `ucc.exe`; re-run with
+UTPT to determine retained vs stripped.
+
 | Package | Script state | Inventoried | Exported | Compiles | Behavior verified |
 |---------|--------------|:-----------:|:--------:|:--------:|:-----------------:|
-| Core    | SCRIPT (expected) | ☐ | ☐ | ☐ | ☐ |
-| Engine  | SCRIPT (expected) | ☐ | ☐ | ☐ | ☐ |
-| Editor  | SCRIPT (expected) | ☐ | ☐ | ☐ | ☐ |
-| _(game packages — add rows from inventory)_ | ? | ☐ | ☐ | ☐ | ☐ |
+| Core        | TBD | ☑ | ☐ | ☐ | ☐ |
+| Engine      | TBD | ☑ | ☐ | ☐ | ☐ |
+| Editor      | TBD | ☑ | ☐ | ☐ | ☐ |
+| Fire        | TBD (stock UE1) | ☑ | ☐ | ☐ | ☐ |
+| UnrealShare | TBD (stock UE1) | ☑ | ☐ | ☐ | ☐ |
+| UWindow     | TBD (stock UE1) | ☑ | ☐ | ☐ | ☐ |
+| HGame       | TBD (game logic) | ☑ | ☐ | ☐ | ☐ |
+| HPModels    | TBD | ☑ | ☐ | ☐ | ☐ |
+| HPParticle  | TBD | ☑ | ☐ | ☐ | ☐ |
+| HProps      | TBD | ☑ | ☐ | ☐ | ☐ |
+| HPSounds    | TBD | ☑ | ☐ | ☐ | ☐ |
 
 ## Milestones
 

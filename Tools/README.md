@@ -3,7 +3,36 @@
 Scripts and notes for local use. **No game binaries or tool executables live
 here** — only text describing how to run them.
 
-## inventory.bat — run this first
+## Status: retail ships no `ucc.exe`
+
+The owner's retail Brother Bear install has **no `ucc.exe`** in `System\`, so
+`batchexport`-based extraction is not available. Package inventory is already
+known (see `docs/ENGINE.md`). Extraction now goes through a standalone
+decompiler that reads `.u` directly.
+
+### Recommended tool: UE Explorer (UELib)
+
+[UE Explorer](https://github.com/EliotVU/Unreal-Library) (a.k.a. UELib)
+decompiles UnrealScript straight from `.u` packages, supports UE1, and
+**reconstructs script from bytecode even when source text was stripped** — the
+expected case for KnowWonder retail packages. Windows, GUI + batch export.
+
+Per-package procedure (run locally on owned files):
+
+1. Open each `.u` from `System\` in UE Explorer.
+2. Note the package's **engine/licensee version** (header) → record once in
+   `docs/ENGINE.md`.
+3. Export decompiled classes as `.uc` into `Source\<Package>\`.
+4. Commit **only** the `.uc` text.
+
+Priority order (highest project value): `HGame` → `HProps` `HPModels`
+`HPParticle` `HPSounds` → `Core` `Engine` `Editor` → stock `Fire`
+`UnrealShare` `UWindow` (cross-check stock against original Unreal 1 sources).
+
+Alternative tool: **UTPT** (Unreal Package Tool) — also standalone, useful for
+asset/class listing and a second opinion on stripped packages.
+
+## inventory.bat — superseded for this install
 
 Produces a complete map of the game's `.u` packages and flags each as
 **SCRIPT** (UnrealScript recoverable) or **STRIPPED** (needs a bytecode
