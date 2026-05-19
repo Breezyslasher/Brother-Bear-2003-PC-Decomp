@@ -5,29 +5,30 @@ after running `Tools/inventory.bat`. One PR per package/class-group.
 
 Legend: ☐ todo · ◐ in progress · ☑ done
 
-Script state TBD for all — first inventory run had no `ucc.exe`; re-run with
-UTPT to determine retained vs stripped.
+Decompilation confirmed via UE Explorer (clean full source, not stubs).
 
 | Package | Script state | Inventoried | Exported | Compiles | Behavior verified |
 |---------|--------------|:-----------:|:--------:|:--------:|:-----------------:|
-| Core        | TBD | ☑ | ☐ | ☐ | ☐ |
-| Engine      | TBD | ☑ | ☐ | ☐ | ☐ |
-| Editor      | TBD | ☑ | ☐ | ☐ | ☐ |
-| Fire        | TBD (stock UE1) | ☑ | ☐ | ☐ | ☐ |
-| UnrealShare | TBD (stock UE1) | ☑ | ☐ | ☐ | ☐ |
-| UWindow     | TBD (stock UE1) | ☑ | ☐ | ☐ | ☐ |
-| HGame       | TBD (game logic) | ☑ | ☐ | ☐ | ☐ |
-| HPModels    | TBD | ☑ | ☐ | ☐ | ☐ |
-| HPParticle  | TBD | ☑ | ☐ | ☐ | ☐ |
-| HProps      | TBD | ☑ | ☐ | ☐ | ☐ |
-| HPSounds    | TBD | ☑ | ☐ | ☐ | ☐ |
+| Core        | recoverable | ☑ | ☐ | ☐ | ☐ |
+| Engine      | recoverable | ☑ | ☐ | ☐ | ☐ |
+| Editor      | recoverable | ☑ | ☐ | ☐ | ☐ |
+| Fire        | recoverable (stock UE1) | ☑ | ☐ | ☐ | ☐ |
+| UnrealShare | recoverable (stock UE1) | ☑ | ☐ | ☐ | ☐ |
+| UWindow     | recoverable (stock UE1) | ☑ | ☐ | ☐ | ☐ |
+| HGame       | recoverable (game logic) ✔ verified | ☑ | ☐ | ☐ | ☐ |
+| HPModels    | recoverable | ☑ | ☐ | ☐ | ☐ |
+| HPParticle  | recoverable | ☑ | ☐ | ☐ | ☐ |
+| HProps      | recoverable | ☑ | ☐ | ☐ | ☐ |
+| HPSounds    | recoverable | ☑ | ☐ | ☐ | ☐ |
 
 ## Milestones
 
-- [ ] M0 — Engine fingerprint recorded (`docs/ENGINE.md`)
-- [ ] M1 — Full package inventory complete (this file populated)
-- [ ] M2 — Core + Engine + Editor script recovered into `Source/`
-- [ ] M3 — Stripped game packages decompiled (bytecode → text)
-- [ ] M4 — Full script set compiles via `ucc make` on matching runtime
+- [x] M0 — Engine fingerprint recorded (`docs/ENGINE.md`)
+- [x] M1 — Full package inventory complete (this file populated)
+- [x] M1.5 — Decompilation proven: UE Explorer recovers HGame to clean,
+      complete UnrealScript (verified on `HGame.Acorn`)
+- [ ] M2 — All packages exported to `.uc` in `Source/`
+- [ ] M3 — `HGame` + `HP*` reviewed/cleaned (game logic)
+- [ ] M4 — Full script set compiles on matching UE1 runtime
 - [ ] M5 — Game boots on OldUnreal UE1 with owner-supplied content
 - [ ] M6 — First additional platform target
