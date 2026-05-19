@@ -1,0 +1,31 @@
+class CloudPuffs extends Smoke_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    Textures=Texture'HPParticle.hp_fx.Particles.FF_SmallPuff'
+    EmitDelay=0.0332031
+    LastUpdateLocation=(X=-113.1070000,Y=32.2342900,Z=-79.8697300)
+    LastEmitLocation=(X=-113.1070000,Y=32.2342900,Z=-79.8697300)
+    LastUpdateRotation=(Pitch=0,Yaw=-16,Roll=0)
+    EmissionResidue=0.0964338
+    Age=8829.4710000
+    ParticlesEmitted=93169
+    Tag="ParticleFX"
+    Location=(X=-113.1070000,Y=32.2342900,Z=-79.8697300)
+    Rotation=(Pitch=0,Yaw=-16,Roll=0)
+    OldLocation=(X=-96.0697900,Y=-0.0520287,Z=-92.0000000)
+}

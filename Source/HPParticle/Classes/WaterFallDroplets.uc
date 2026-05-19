@@ -1,0 +1,51 @@
+class WaterFallDroplets extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SizeDelay=0.5000000
+    AlphaGrowPeriod=0.5000000
+    SizeGrowPeriod=1.0000000
+    Chaos=24.0000000
+    Elasticity=4.0000000
+    Attraction=(X=100.0000000,Y=-20.0000000,Z=150.0000000)
+    Damping=3.0000000
+    GravityModifier=-6.0000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=160.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.WaterDrop_pd'
+    Age=643.2258000
+    ParticlesEmitted=50
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    MassInfo=()
+    SizeInfo=()
+    RevolutionInfo=()
+    RotationInfo(3)=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    bDynamicLight=true
+    Tag="WaterFallDroplets"
+    Location=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    OldLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    DrawType=9
+    CollisionRadius=75.0000000
+    CollisionHeight=35.0000000
+}

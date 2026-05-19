@@ -1,0 +1,52 @@
+class WaterfallMist_01 extends Smoke_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Attraction=(X=-0.1000000,Y=-0.1000000,Z=-0.1000000)
+    Damping=3.0000000
+    GravityModifier=0.5000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=300.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke4'
+    LastUpdateLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    LastEmitLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    LastUpdateRotation=(Pitch=16336,Yaw=0,Roll=0)
+    EmissionResidue=0.2075200
+    Age=3280.4040000
+    ParticlesEmitted=60
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    FadingInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    WarmupInfo=()
+    bDynamicLight=true
+    Tag="WaterfallMist_01"
+    Location=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    Rotation=(Pitch=16336,Yaw=0,Roll=0)
+    OldLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    bSelected=true
+    DrawType=9
+}

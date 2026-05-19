@@ -1,0 +1,40 @@
+class Spawn_flash_3 extends Object_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SpinRate=()
+    SizeDelay=2.0000000
+    SizeGrowPeriod=4.0000000
+    Chaos=3.0000000
+    ChaosDelay=0.5000000
+    ParticlesAlive=5
+    ParticlesMax=5
+    Textures=Texture'HPParticle.hp_fx.Particles.flare4'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RevolutionInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    Tag="Spawn_flash_3"
+    DrawType=9
+    CollisionRadius=40.0000000
+    CollisionHeight=40.0000000
+}

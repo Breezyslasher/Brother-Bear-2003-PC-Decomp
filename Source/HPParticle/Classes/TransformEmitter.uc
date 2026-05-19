@@ -1,0 +1,40 @@
+class TransformEmitter extends Game_FX;
+
+defaultproperties
+{
+    bSteadyState=true
+    bRespondToTrigger=true
+    bStartDisabled=true
+    bConverted=true
+    CollisionInfo(1)=()
+    ColorInfo(0)=()
+    ColorInfo(1)=()
+    FadingInfo=()
+    GeneralInfo(0)=()
+    GeneralInfo(1)=()
+    LocalInfo(1)=()
+    LocationInfo(0)=()
+    LocationInfo(1)=()
+    MeshSpawningInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RevolutionInfo(0)=()
+    RevolutionInfo(1)=()
+    RotationInfo(0)=()
+    RotationInfo(1)=()
+    VelocityInfo(0)=()
+    VelocityInfo(1)=()
+    VelocityInfo(3)=()
+    TextureInfo(0)=()
+    TextureInfo(1)=()
+    TimeInfo(0)=()
+    TimeInfo(1)=()
+    SpriteInfo(0)=()
+    SpriteInfo(1)=()
+    AutoDestroy=true
+    Tag="TransformEmitter"
+    DrawType=9
+    CutName="transformemitter"
+}

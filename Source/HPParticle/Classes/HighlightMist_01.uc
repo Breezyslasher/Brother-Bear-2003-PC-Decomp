@@ -1,0 +1,40 @@
+class HighlightMist_01 extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    AlphaDelay=0.2500000
+    AlphaGrowPeriod=0.7500000
+    Chaos=1.0000000
+    Attraction=(X=6.0000000,Y=6.0000000,Z=6.0000000)
+    Distribution=2
+    Gravity=(X=0.0000000,Y=0.0000000,Z=25.0000000)
+    Textures=Texture'HPParticle.hp_fx.General.HighlightGlow'
+    LastUpdateLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    LastEmitLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    LastUpdateRotation=(Pitch=16336,Yaw=0,Roll=0)
+    EmissionResidue=0.2075200
+    Age=3280.4040000
+    ParticlesEmitted=60
+    bDynamicLight=true
+    Tag="HighlightMist_01"
+    Location=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    Rotation=(Pitch=16336,Yaw=0,Roll=0)
+    OldLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    bSelected=true
+}

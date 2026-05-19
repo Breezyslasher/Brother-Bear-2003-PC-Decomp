@@ -1,0 +1,48 @@
+class AmbientBugs_WhiteMotes extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    Decay=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    AlphaDelay=8.0000000
+    SizeDelay=10.0000000
+    AlphaGrowPeriod=1.0000000
+    SizeGrowPeriod=0.8333333
+    Chaos=6.0000000
+    Attraction=(X=0.0200000,Y=0.0200000,Z=0.1000000)
+    Damping=1.0000000
+    Gravity=(X=-30.0000000,Y=0.0000000,Z=0.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke1'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    AutoReset=true
+    bHighDetail=true
+    Tag="AmbientBugs_WhiteMotes"
+    Rotation=(Pitch=16640,Yaw=0,Roll=0)
+    bRelevantInSoftwareRenderer=false
+    DrawType=9
+}

@@ -1,0 +1,1 @@
+class MenuMapLocationMarker extends Info;

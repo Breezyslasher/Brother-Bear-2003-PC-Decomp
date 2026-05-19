@@ -1,0 +1,1 @@
+class CreatureFX extends Emitter;

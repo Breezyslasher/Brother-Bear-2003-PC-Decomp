@@ -1,0 +1,29 @@
+class BearObjectRollover_01 extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Chaos=1.0000000
+    ChaosDelay=0.5000000
+    Damping=16.0000000
+    Distribution=2
+    Textures=Texture'HPParticle.hp_fx.Particles.BearObjRollover'
+    Tag="BearObjectRollover_01"
+    Rotation=(Pitch=-16352,Yaw=0,Roll=0)
+    DesiredRotation=(Pitch=-16352,Yaw=0,Roll=0)
+}

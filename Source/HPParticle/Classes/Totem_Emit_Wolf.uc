@@ -1,0 +1,30 @@
+class Totem_Emit_Wolf extends Pickup_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    AlphaDelay=1.0000000
+    Chaos=1.0000000
+    Attraction=(X=2.0000000,Y=2.0000000,Z=0.0000000)
+    Damping=1.5000000
+    Distribution=2
+    GravityModifier=-0.2000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=0.2500000)
+    Textures=Texture'HPParticle.hp_fx.Particles.Dot_2'
+    Tag="Totem_Emit_Wolf"
+    Rotation=(Pitch=16640,Yaw=0,Roll=0)
+}

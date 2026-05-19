@@ -1,0 +1,1 @@
+class BearsRespawnPoint extends RespawnPoint;

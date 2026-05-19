@@ -1,0 +1,34 @@
+class Waterfall extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    Decay=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    Gravity=(X=0.0000000,Y=0.0000000,Z=-500.0000000)
+    ParticlesAlive=300
+    Textures=Texture'HPParticle.hp_fx.Particles.WaterSpatter_mm'
+    LastUpdateLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    LastEmitLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    LastUpdateRotation=(Pitch=16336,Yaw=0,Roll=0)
+    EmissionResidue=0.2075200
+    Age=3280.4040000
+    ParticlesEmitted=60
+    bDynamicLight=true
+    Tag="Waterfall"
+    Location=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    Rotation=(Pitch=16336,Yaw=0,Roll=0)
+    OldLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    bSelected=true
+}

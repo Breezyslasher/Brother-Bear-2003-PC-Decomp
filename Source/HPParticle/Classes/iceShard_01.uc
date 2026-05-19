@@ -1,0 +1,47 @@
+class iceShard_01 extends Object_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    Period=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    ColorDelay=0.2000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=-2000.0000000)
+    ParticlesMax=100
+    Textures=Texture'HPParticle.hp_fx.Particles.IceShardPfx'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    FadingInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    AutoReset=true
+    bTrailerSameRotation=true
+    Tag="iceShard_01"
+    Rotation=(Pitch=-16352,Yaw=0,Roll=0)
+    DrawType=9
+    DesiredRotation=(Pitch=0,Yaw=0,Roll=0)
+}

@@ -1,0 +1,45 @@
+class bearBushSticks extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Elasticity=0.1500000
+    Damping=1.5000000
+    Distribution=2
+    Gravity=(X=0.0000000,Y=0.0000000,Z=-600.0000000)
+    ParticlesMax=120
+    Textures=Texture'HPParticle.hp_fx.Leaves.BearBushShrapnel'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    MeshSpawningInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    Tag="bearBushSticks"
+    DrawType=9
+    Style=2
+}

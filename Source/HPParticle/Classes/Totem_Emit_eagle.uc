@@ -1,0 +1,51 @@
+class Totem_Emit_eagle extends Pickup_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    Period=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    AlphaDelay=0.5000000
+    AlphaGrowPeriod=0.2000000
+    Attraction=(X=-5.0000000,Y=-5.0000000,Z=-2.0000000)
+    Damping=30.0000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=700.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.flare4'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    FadingInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    MeshSpawningInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    WarmupInfo=()
+    AutoReset=true
+    bTrailerSameRotation=true
+    Tag="Totem_Emit_eagle"
+    Rotation=(Pitch=-16352,Yaw=0,Roll=0)
+    DrawType=9
+    DrawScale=2.0000000
+    DesiredRotation=(Pitch=-16352,Yaw=0,Roll=0)
+}

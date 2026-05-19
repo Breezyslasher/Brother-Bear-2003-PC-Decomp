@@ -1,0 +1,1 @@
+class WizardPickups extends ParticleFX;

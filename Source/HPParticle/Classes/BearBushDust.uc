@@ -1,0 +1,40 @@
+class BearBushDust extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    Attraction=(X=5.0000000,Y=5.0000000,Z=5.0000000)
+    Damping=5.0000000
+    ParticlesMax=20
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke4'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    FadingInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    RotationInfo(0)=()
+    RotationInfo(1)=()
+    RotationInfo(2)=()
+    RotationInfo(3)=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    Tag="BearBushDust"
+    DrawType=9
+}

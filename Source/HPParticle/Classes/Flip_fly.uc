@@ -1,0 +1,33 @@
+class Flip_fly extends AllSpellCast_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    AlphaGrowPeriod=0.1000000
+    Attraction=(X=10.0000000,Y=10.0000000,Z=10.0000000)
+    Damping=1.0000000
+    Textures=Texture'HPParticle.hp_fx.Particles.flare4'
+    LastUpdateLocation=(X=132.0000000,Y=-348.0000000,Z=-44.5005600)
+    LastEmitLocation=(X=132.0000000,Y=-348.0000000,Z=-44.5005600)
+    LastUpdateRotation=(Pitch=16464,Yaw=0,Roll=0)
+    EmissionResidue=0.0382767
+    Age=1139.4200000
+    ParticlesEmitted=53159
+    bDynamicLight=true
+    Tag="Dummyparticle"
+    Location=(X=132.0000000,Y=-348.0000000,Z=-44.5005600)
+    OldLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    bSelected=true
+}

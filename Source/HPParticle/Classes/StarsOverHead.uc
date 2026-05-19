@@ -1,0 +1,50 @@
+class StarsOverHead extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    DripTime=()
+    Gravity=(X=0.0000000,Y=0.0000000,Z=300.0000000)
+    Textures=Texture'HPParticle.hp_fx.General.LensFlareHighlight'
+    bConverted=true
+    ColorInfo(0)=()
+    ColorInfo(1)=()
+    FadingInfo(0)=()
+    FadingInfo(1)=()
+    GeneralInfo(0)=()
+    GeneralInfo(1)=()
+    LocalInfo(0)=()
+    LocalInfo(1)=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RevolutionInfo(0)=()
+    RevolutionInfo(1)=()
+    RotationInfo=()
+    VelocityInfo(0)=()
+    VelocityInfo(1)=()
+    TextureInfo(0)=()
+    TextureInfo(1)=()
+    TimeInfo=()
+    WarmupInfo=()
+    AutoReset=true
+    Tag="StarsOverHead"
+    Rotation=(Pitch=-16352,Yaw=0,Roll=0)
+    DrawType=9
+    DesiredRotation=(Pitch=-16352,Yaw=0,Roll=0)
+}

@@ -1,0 +1,34 @@
+class SilverUnlock extends WizardCards_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Chaos=10.0000000
+    Attraction=(X=0.2500000,Y=0.2500000,Z=0.0000000)
+    Damping=2.0000000
+    GravityModifier=0.0500000
+    ParticlesMax=150
+    Textures=Texture'HPParticle.hp_fx.Particles.Key3'
+    Age=643.2258000
+    ParticlesEmitted=50
+    bDynamicLight=true
+    Tag="Dummyparticle"
+    Location=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    OldLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    CollisionRadius=75.0000000
+    CollisionHeight=35.0000000
+    RotationRate=(Pitch=16464,Yaw=0,Roll=0)
+}

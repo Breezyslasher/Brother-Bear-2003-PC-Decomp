@@ -1,0 +1,37 @@
+class Starhighlight extends Pickup_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    Distribution=2
+    Textures=Texture'HPParticle.hp_fx.General.LensFlareHighlight'
+    bConverted=true
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    MeshSpawningInfo(0)=()
+    MeshSpawningInfo(3)=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    TextureInfo=()
+    TimeInfo=()
+    AutoReset=true
+    Tag="Starhighlight"
+    Rotation=(Pitch=16640,Yaw=0,Roll=0)
+    DrawType=9
+}

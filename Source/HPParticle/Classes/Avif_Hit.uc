@@ -1,0 +1,30 @@
+class Avif_Hit extends AllSpellCast_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    DripTime=()
+    SizeGrowPeriod=0.2000000
+    Chaos=50.0000000
+    Damping=4.0000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=50.0000000)
+    ParticlesMax=200
+    Textures=Texture'HPParticle.hp_fx.Particles.Reward_Silver'
+    Physics=5
+    bFixedRotationDir=true
+    RotationRate=(Pitch=50000,Yaw=0,Roll=0)
+}

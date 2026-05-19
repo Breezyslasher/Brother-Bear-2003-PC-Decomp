@@ -1,0 +1,37 @@
+class SpearEffects extends Object_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    SizeGrowPeriod=0.1250000
+    Textures=Texture'HPParticle.hp_fx.Particles.FF_SmallPuff'
+    bConverted=true
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    bTrailerPrePivot=true
+    Tag="SpearEffects"
+    DrawType=9
+    PrePivot=(X=58.0000000,Y=0.0000000,Z=0.0000000)
+}

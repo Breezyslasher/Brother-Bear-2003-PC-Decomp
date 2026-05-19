@@ -1,0 +1,39 @@
+class BearSnow extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    AlphaGrowPeriod=0.5000000
+    Gravity=(X=0.0000000,Y=-200.0000000,Z=-550.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.WaterSpatter_mm'
+    ParticlesEmitted=50
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    bHighDetail=true
+    Tag="BearSnow"
+    DrawType=9
+}

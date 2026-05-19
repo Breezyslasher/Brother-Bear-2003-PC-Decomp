@@ -1,0 +1,36 @@
+class VoFSteamJet2 extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Damping=3.0000000
+    ParticlesMax=40
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke4'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    Tag="VoFSteamJet2"
+    Rotation=(Pitch=48995,Yaw=0,Roll=0)
+    DrawType=9
+}

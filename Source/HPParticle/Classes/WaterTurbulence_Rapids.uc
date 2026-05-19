@@ -1,0 +1,45 @@
+class WaterTurbulence_Rapids extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SizeGrowPeriod=0.1250000
+    Attraction=(X=16.0000000,Y=0.0000000,Z=0.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.WaterDrop_pd'
+    Age=643.2258000
+    ParticlesEmitted=50
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    AutoReset=true
+    bDynamicLight=true
+    Tag="WaterTurbulence_Rapids"
+    Location=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    OldLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    DrawType=9
+    CollisionRadius=75.0000000
+    CollisionHeight=35.0000000
+}

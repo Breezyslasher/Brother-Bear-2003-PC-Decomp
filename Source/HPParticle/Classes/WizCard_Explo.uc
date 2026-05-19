@@ -1,0 +1,29 @@
+class WizCard_Explo extends WizardCards_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    SizeEndScale=()
+    Damping=3.5000000
+    GravityModifier=0.2000000
+    ParticlesMax=80
+    Textures=Texture'HPParticle.hp_fx.Particles.flare4'
+    LastUpdateLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    LastEmitLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    LastUpdateRotation=(Pitch=16400,Yaw=0,Roll=0)
+    Age=643.2258000
+    ParticlesEmitted=50
+    bDynamicLight=true
+    Tag="Dummyparticle"
+    Location=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    Rotation=(Pitch=16400,Yaw=0,Roll=0)
+    OldLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+}

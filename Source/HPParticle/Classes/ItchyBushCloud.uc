@@ -1,0 +1,42 @@
+class ItchyBushCloud extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Chaos=2.0000000
+    ChaosDelay=1.0000000
+    Damping=2.0000000
+    GravityModifier=-0.0500000
+    ParticlesMax=30
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke4'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    FadingInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    Tag="ItchyBushCloud"
+    Rotation=(Pitch=48995,Yaw=0,Roll=0)
+    DrawType=9
+}

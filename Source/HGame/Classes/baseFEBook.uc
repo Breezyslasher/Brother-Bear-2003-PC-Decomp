@@ -1,0 +1,1 @@
+class baseFEBook extends UWindowDialogClientWindow;

@@ -1,0 +1,31 @@
+class BronzeStamina extends WizardCards_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    Attraction=(X=-0.3000000,Y=-0.3000000,Z=-0.5000000)
+    Damping=3.0000000
+    GravityModifier=0.2000000
+    ParticlesMax=100
+    Textures=Texture'HPParticle.hp_fx.Particles.healthmeter'
+    Age=643.2258000
+    ParticlesEmitted=50
+    bDynamicLight=true
+    Tag="Dummyparticle"
+    Location=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    OldLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    CollisionRadius=75.0000000
+    CollisionHeight=35.0000000
+}

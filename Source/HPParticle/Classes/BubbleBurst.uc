@@ -1,0 +1,45 @@
+class BubbleBurst extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SpinRate=()
+    AlphaDelay=0.1500000
+    AlphaGrowPeriod=0.0300000
+    SizeGrowPeriod=0.1250000
+    Damping=0.7500000
+    Gravity=(X=30.0000000,Y=0.0000000,Z=200.0000000)
+    ParticlesMax=30
+    Textures=Texture'HPParticle.hp_fx.Particles.WaterDrop_pd'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    Tag="BubbleBurst"
+    DrawType=9
+    CollisionRadius=75.0000000
+    CollisionHeight=35.0000000
+}

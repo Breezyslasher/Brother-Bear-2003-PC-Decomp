@@ -1,0 +1,30 @@
+class Flip_react extends AllSpellCast_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorEnd=()
+    SizeEndScale=()
+    SpinRate=()
+    DripTime=()
+    Attraction=(X=0.0000000,Y=0.0000000,Z=20.0000000)
+    Damping=1.5000000
+    Gravity=(X=0.0000000,Y=100.0000000,Z=-10.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.Sparkle_3'
+    LastUpdateLocation=(X=-384.5476000,Y=201.8692000,Z=16.4445200)
+    LastEmitLocation=(X=-384.5476000,Y=201.8692000,Z=16.4445200)
+    LastUpdateRotation=(Pitch=4960,Yaw=-16336,Roll=0)
+    EmissionResidue=0.2436370
+    Age=915.6707000
+    Tag="ParticleFX"
+    Location=(X=-384.5476000,Y=201.8692000,Z=16.4445200)
+    Rotation=(Pitch=4960,Yaw=-16336,Roll=0)
+    OldLocation=(X=-346.2101000,Y=443.2638000,Z=16.4445200)
+}

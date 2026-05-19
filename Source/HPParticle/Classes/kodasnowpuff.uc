@@ -1,0 +1,42 @@
+class kodasnowpuff extends Object_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    Period=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    ColorDelay=0.2000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=-2000.0000000)
+    ParticlesMax=100
+    Textures=Texture'HPParticle.hp_fx.Particles.WaterSpatter_mm'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    bTrailerSameRotation=true
+    Tag="kodasnowpuff"
+    Rotation=(Pitch=-16352,Yaw=0,Roll=0)
+    DrawType=9
+    DesiredRotation=(Pitch=0,Yaw=0,Roll=0)
+}

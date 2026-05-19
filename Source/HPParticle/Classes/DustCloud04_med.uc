@@ -1,0 +1,38 @@
+class DustCloud04_med extends Smoke_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Chaos=1.0000000
+    Damping=0.7500000
+    ParticlesMax=50
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke4'
+    bConverted=true
+    ColorInfo=()
+    FadingInfo(0)=()
+    FadingInfo(2)=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    Tag="DustCloud04_med"
+    DrawType=9
+}

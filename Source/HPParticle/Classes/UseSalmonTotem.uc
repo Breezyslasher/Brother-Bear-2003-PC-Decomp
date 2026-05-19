@@ -1,0 +1,55 @@
+class UseSalmonTotem extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Elasticity=0.1000000
+    Damping=1.5000000
+    Distribution=2
+    Gravity=(X=0.0000000,Y=0.0000000,Z=-600.0000000)
+    ParticlesMax=100
+    Textures=Texture'HPParticle.hp_fx.Leaves.bearVineLeaf'
+    bConverted=true
+    AccelerationInfo=()
+    CollisionInfo(0)=()
+    CollisionInfo(1)=()
+    ColorInfo(0)=()
+    ColorInfo(1)=()
+    GeneralInfo(0)=()
+    GeneralInfo(1)=()
+    LocalInfo(0)=()
+    LocalInfo(1)=()
+    LocationInfo(0)=()
+    LocationInfo(1)=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    VelocityInfo(0)=()
+    VelocityInfo(1)=()
+    SpawningInfo(0)=()
+    SpawningInfo(1)=()
+    TextureInfo(0)=()
+    TextureInfo(1)=()
+    TimeInfo(0)=()
+    TimeInfo(1)=()
+    AutoDestroy=true
+    Tag="UseSalmonTotem"
+    DrawType=9
+    Style=2
+}

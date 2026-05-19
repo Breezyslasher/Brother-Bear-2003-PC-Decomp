@@ -1,0 +1,39 @@
+class DustCloud01_tiny extends Smoke_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Chaos=1.0000000
+    Damping=0.5000000
+    ParticlesMax=20
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke4'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    FadingInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    AutoReset=true
+    Tag="DustCloud01_tiny"
+    Rotation=(Pitch=48995,Yaw=0,Roll=0)
+    DrawType=9
+}

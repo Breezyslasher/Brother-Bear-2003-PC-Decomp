@@ -1,0 +1,64 @@
+class Lapf_hit extends AllSpellCast_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    SizeGrowPeriod=0.5000000
+    Damping=4.0000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=200.0000000)
+    ParticlesMax=300
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke4'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo(0)=()
+    ColorInfo(1)=()
+    FadingInfo(1)=()
+    GeneralInfo(0)=()
+    GeneralInfo(1)=()
+    GeneralInfo(2)=()
+    LocalInfo(0)=()
+    LocalInfo(1)=()
+    LocalInfo(2)=()
+    LocationInfo(0)=()
+    LocationInfo(1)=()
+    LocationInfo(2)=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RevolutionInfo(0)=()
+    RevolutionInfo(1)=()
+    RotationInfo(0)=()
+    RotationInfo(1)=()
+    RotationInfo(2)=()
+    VelocityInfo(0)=()
+    VelocityInfo(2)=()
+    SpawningInfo(0)=()
+    SpawningInfo(1)=()
+    SpawningInfo(2)=()
+    TextureInfo(0)=()
+    TextureInfo(1)=()
+    TextureInfo(2)=()
+    TimeInfo(0)=()
+    TimeInfo(1)=()
+    TimeInfo(2)=()
+    AutoDestroy=true
+    Physics=5
+    Tag="Lapf_hit"
+    DrawType=9
+    bFixedRotationDir=true
+    RotationRate=(Pitch=50000,Yaw=0,Roll=0)
+}

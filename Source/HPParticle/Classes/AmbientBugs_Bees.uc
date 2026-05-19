@@ -1,0 +1,29 @@
+class AmbientBugs_Bees extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    Decay=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SpinRate=()
+    bSystemRelative=true
+    Chaos=64.0000000
+    Attraction=(X=18.0000000,Y=18.0000000,Z=5.0000000)
+    Damping=1.0000000
+    Textures=Texture'HPParticle.hp_fx.Bugs.bee_01_pd'
+    bHighDetail=true
+    Tag="AmbientBugs_Bees"
+    Rotation=(Pitch=16640,Yaw=0,Roll=0)
+    Style=2
+    SoundRadius=2000.0000000
+}

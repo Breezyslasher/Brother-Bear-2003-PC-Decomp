@@ -1,0 +1,42 @@
+class BubbleSplashEntry extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    Chaos=30.0000000
+    ChaosDelay=30.0000000
+    Damping=3.0000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=100.0000000)
+    ParticlesMax=50
+    Textures=Texture'HPParticle.hp_fx.Particles.Bubble_01'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    bDynamicLight=true
+    Tag="BubbleSplashEntry"
+    DrawType=9
+}

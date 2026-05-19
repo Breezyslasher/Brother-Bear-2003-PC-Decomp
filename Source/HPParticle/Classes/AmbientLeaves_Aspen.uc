@@ -1,0 +1,46 @@
+class AmbientLeaves_Aspen extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Chaos=16.0000000
+    GravityModifier=0.1500000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=0.2500000)
+    ParticlesAlive=12
+    Textures=Texture'HPParticle.hp_fx.Leaves.RotLeaf_a00'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RevolutionInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    SpriteInfo=()
+    bHighDetail=true
+    Tag="AmbientLeaves_Aspen"
+    Rotation=(Pitch=48995,Yaw=0,Roll=0)
+    DrawType=9
+    Style=2
+}

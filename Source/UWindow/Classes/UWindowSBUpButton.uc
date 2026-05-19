@@ -1,0 +1,45 @@
+class UWindowSBUpButton extends UWindowButton;
+
+var float NextClickTime;
+
+function Created()
+{
+    bNoKeyboard = true;
+    super.Created();
+    return;
+}
+
+function BeforePaint(Canvas C, float X, float Y)
+{
+    LookAndFeel.SB_SetupUpButton(self);
+    return;
+}
+
+function LMouseDown(float X, float Y)
+{
+    super(UWindowWindow).LMouseDown(X, Y);
+    // End:0x1B
+    if(bDisabled)
+    {
+        return;
+    }
+    UWindowVScrollBar(ParentWindow).Scroll(-UWindowVScrollBar(ParentWindow).ScrollAmount);
+    NextClickTime = GetLevel().TimeSeconds + 0.5000000;
+    return;
+}
+
+function Tick(float Delta)
+{
+    // End:0x77
+    if((bMouseDown && NextClickTime > byte(0)) && NextClickTime < GetLevel().TimeSeconds)
+    {
+        UWindowVScrollBar(ParentWindow).Scroll(-UWindowVScrollBar(ParentWindow).ScrollAmount);
+        NextClickTime = GetLevel().TimeSeconds + 0.1000000;
+    }
+    // End:0x8D
+    if(!bMouseDown)
+    {
+        NextClickTime = 0.0000000;
+    }
+    return;
+}

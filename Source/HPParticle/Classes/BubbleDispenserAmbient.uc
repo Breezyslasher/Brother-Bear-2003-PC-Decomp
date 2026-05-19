@@ -1,0 +1,49 @@
+class BubbleDispenserAmbient extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SpinRate=()
+    DripTime=()
+    AlphaDelay=0.1500000
+    AlphaGrowPeriod=0.0300000
+    SizeGrowPeriod=0.1250000
+    Attraction=(X=8.0000000,Y=8.0000000,Z=0.0000000)
+    Damping=0.7500000
+    Gravity=(X=30.0000000,Y=0.0000000,Z=200.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.WaterDrop_pd'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RevolutionInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    WarmupInfo=()
+    AutoReset=true
+    Tag="BubbleDispenserAmbient"
+    DrawType=9
+    CollisionRadius=75.0000000
+    CollisionHeight=35.0000000
+}

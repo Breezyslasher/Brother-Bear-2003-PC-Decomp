@@ -1,0 +1,46 @@
+class WaterSplashSmall extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SizeDelay=0.5000000
+    AlphaGrowPeriod=0.5000000
+    SizeGrowPeriod=2.5000000
+    Damping=7.0000000
+    GravityModifier=3.0000000
+    Gravity=(X=0.0000000,Y=0.0000000,Z=-3.0000000)
+    ParticlesMax=100
+    Textures=Texture'HPParticle.hp_fx.Particles.WaterDrop_pd'
+    Age=643.2258000
+    ParticlesEmitted=50
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    bDynamicLight=true
+    Tag="WaterSplashSmall"
+    Location=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    OldLocation=(X=0.0000000,Y=0.0000000,Z=32.0000000)
+    DrawType=9
+    CollisionRadius=75.0000000
+    CollisionHeight=35.0000000
+}

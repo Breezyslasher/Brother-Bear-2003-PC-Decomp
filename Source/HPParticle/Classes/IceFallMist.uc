@@ -1,0 +1,54 @@
+class IceFallMist extends Object_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Attraction=(X=-0.1000000,Y=-0.1000000,Z=-0.1000000)
+    Distribution=2
+    ParticlesMax=40
+    Textures=Texture'HPParticle.hp_fx.Particles.Smoke1'
+    LastUpdateLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    LastEmitLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    LastUpdateRotation=(Pitch=16336,Yaw=0,Roll=0)
+    EmissionResidue=0.2075200
+    Age=3280.4040000
+    ParticlesEmitted=60
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    FadingInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    MeshSpawningInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    VelocityInfo=()
+    SpawningInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    bDynamicLight=true
+    Tag="IceFallMist"
+    Location=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    Rotation=(Pitch=16336,Yaw=0,Roll=0)
+    OldLocation=(X=224.0000000,Y=0.0000000,Z=32.0000000)
+    bSelected=true
+    DrawType=9
+}

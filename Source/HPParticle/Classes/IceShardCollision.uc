@@ -1,0 +1,56 @@
+class IceShardCollision extends Object_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    Period=()
+    Decay=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Distribution=2
+    ParticlesMax=100
+    Textures=Texture'HPParticle.hp_fx.Particles.IceShardPfx'
+    RenderPrimitive=3
+    bConverted=true
+    AccelerationInfo(0)=()
+    AccelerationInfo(1)=()
+    ColorInfo=()
+    GeneralInfo(0)=()
+    GeneralInfo(1)=()
+    LocalInfo(0)=()
+    LocalInfo(1)=()
+    LocationInfo(0)=()
+    LocationInfo(1)=()
+    MeshSpawningInfo(0)=()
+    MeshSpawningInfo(1)=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo(0)=()
+    RotationInfo(1)=()
+    VelocityInfo(0)=()
+    VelocityInfo(1)=()
+    SpawningInfo(0)=()
+    SpawningInfo(1)=()
+    TextureInfo=()
+    TimeInfo(0)=()
+    TimeInfo(1)=()
+    bTrailerSameRotation=true
+    Tag="IceShardCollision"
+    Rotation=(Pitch=-16352,Yaw=0,Roll=0)
+    DrawType=9
+    Style=2
+    DesiredRotation=(Pitch=0,Yaw=0,Roll=0)
+}

@@ -1,0 +1,1 @@
+class CauldronFX extends ParticleFX;

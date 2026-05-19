@@ -1,0 +1,46 @@
+class AmbientBugs_Fireflies extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    Decay=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    AlphaGrowPeriod=1.0000000
+    Chaos=6.0000000
+    Attraction=(X=0.0200000,Y=0.0200000,Z=0.1000000)
+    Damping=1.0000000
+    Textures=Texture'HPParticle.hp_fx.Particles.Dot_2'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    FadingInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    bHighDetail=true
+    Tag="AmbientBugs_Fireflies"
+    Rotation=(Pitch=16640,Yaw=0,Roll=0)
+    DrawType=9
+}

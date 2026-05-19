@@ -1,0 +1,32 @@
+class SpellVoldTrackingFX extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    ColorStart=()
+    ColorEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Chaos=1.0000000
+    Attraction=(X=10.0000000,Y=10.0000000,Z=10.0000000)
+    Damping=1.0000000
+    GravityModifier=-0.1000000
+    Textures=Texture'HPParticle.hp_fx.Spells.Les_VoldSpell'
+    LastUpdateLocation=(X=-383.8600000,Y=-178.5758000,Z=65.7309300)
+    LastEmitLocation=(X=-383.8600000,Y=-178.5758000,Z=65.7309300)
+    LastUpdateRotation=(Pitch=16144,Yaw=-16336,Roll=0)
+    EmissionResidue=0.8102570
+    Age=13676.8700000
+    Tag="ParticleFX"
+    Location=(X=-383.8600000,Y=-178.5758000,Z=65.7309300)
+    Rotation=(Pitch=16144,Yaw=-16336,Roll=0)
+    OldLocation=(X=1.1334670,Y=115.5254000,Z=68.5724000)
+}

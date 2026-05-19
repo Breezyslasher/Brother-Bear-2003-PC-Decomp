@@ -1,0 +1,43 @@
+class StarSelection extends Pickup_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    SpinRate=()
+    Chaos=1.0000000
+    Attraction=(X=12.0000000,Y=12.0000000,Z=0.0000000)
+    Gravity=(X=0.0000000,Y=0.0000000,Z=30.0000000)
+    Textures=Texture'HPParticle.hp_fx.General.LensFlareHighlight'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RevolutionInfo=()
+    RotationInfo=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    AutoReset=true
+    Tag="StarSelection"
+    Rotation=(Pitch=16640,Yaw=0,Roll=0)
+    DrawType=9
+}

@@ -1,0 +1,45 @@
+class BubbleWaterFall_01 extends Game_FX;
+
+defaultproperties
+{
+    ParticlesPerSec=()
+    SourceWidth=()
+    SourceHeight=()
+    SourceDepth=()
+    AngularSpreadWidth=()
+    AngularSpreadHeight=()
+    bSteadyState=true
+    Speed=()
+    Lifetime=()
+    ColorStart=()
+    ColorEnd=()
+    AlphaStart=()
+    AlphaEnd=()
+    SizeWidth=()
+    SizeLength=()
+    SizeEndScale=()
+    Chaos=60.0000000
+    ChaosDelay=30.0000000
+    Elasticity=1.0000000
+    Damping=3.0000000
+    Gravity=(X=0.0000000,Y=-2000.0000000,Z=500.0000000)
+    Textures=Texture'HPParticle.hp_fx.Particles.Bubble_01'
+    bConverted=true
+    AccelerationInfo=()
+    ColorInfo=()
+    GeneralInfo=()
+    LocalInfo=()
+    LocationInfo=()
+    SizeInfo(0)=()
+    SizeInfo(1)=()
+    SizeInfo(2)=()
+    SizeInfo(3)=()
+    RotationInfo=()
+    VelocityInfo=()
+    TextureInfo=()
+    TimeInfo=()
+    AutoReset=true
+    bDynamicLight=true
+    Tag="BubbleWaterFall_01"
+    DrawType=9
+}

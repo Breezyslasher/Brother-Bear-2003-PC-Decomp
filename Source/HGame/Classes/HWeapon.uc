@@ -1,0 +1,1 @@
+class HWeapon extends Weapon;
