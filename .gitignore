@@ -1,0 +1,51 @@
+# ===== NEVER commit copyrighted game content =====
+# You must own the game; keep its files local only.
+
+# Unreal Engine package/content formats
+*.u
+*.unr
+*.utx
+*.uax
+*.umx
+*.usx
+*.uvx
+*.usm
+*.dfx
+*.ka
+
+# Executables / native engine binaries
+*.exe
+*.dll
+*.icd
+*.so
+*.dylib
+
+# Movies / audio / images shipped with the game
+*.bik
+*.smk
+*.mp3
+*.ogg
+*.wav
+*.bmp
+*.dds
+*.tga
+*.pcx
+
+# Whole content tree if someone drops a game install here
+/Assets/*
+!/Assets/.gitkeep
+/System/
+/Maps/
+/Textures/
+/Sounds/
+/Music/
+/Movies/
+
+# ===== Build / tooling noise =====
+*.log
+*.tmp
+*.bak
+/build/
+/out/
+.DS_Store
+Thumbs.db
