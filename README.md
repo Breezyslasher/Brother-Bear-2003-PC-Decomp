@@ -4,9 +4,11 @@ A community effort to recover the source of **Disney's Brother Bear** (PC, 2003)
 and make it buildable/portable to modern and additional platforms — in the
 spirit of [isledecomp/isle](https://github.com/isledecomp/isle).
 
-> **Status:** bootstrapping. No code recovered yet. See
-> [`docs/GETTING_STARTED.md`](docs/GETTING_STARTED.md) for the plan and how to
-> contribute.
+> **Status:** UnrealScript fully recovered — all 11 packages, 1043 classes in
+> [`Source/`](Source/) (HGame holds the Brother Bear game logic). Next:
+> compile on a matching OldUnreal UE1 runtime — see
+> [`docs/PORTING.md`](docs/PORTING.md). For background and contributing, see
+> [`docs/GETTING_STARTED.md`](docs/GETTING_STARTED.md).
 
 ## Important: this is *not* an x86 binary-match decomp
 

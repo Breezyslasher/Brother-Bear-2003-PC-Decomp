@@ -27,8 +27,10 @@ Decompilation confirmed via UE Explorer (clean full source, not stubs).
 - [x] M1 — Full package inventory complete (this file populated)
 - [x] M1.5 — Decompilation proven: UE Explorer recovers HGame to clean,
       complete UnrealScript (verified on `HGame.Acorn`)
-- [ ] M2 — All packages exported to `.uc` in `Source/`
-- [ ] M3 — `HGame` + `HP*` reviewed/cleaned (game logic)
-- [ ] M4 — Full script set compiles on matching UE1 runtime
+- [x] M2 — All packages exported to `.uc` in `Source/` (1043 classes)
+- [ ] M3 — Pick matching OldUnreal UE1 runtime (`docs/PORTING.md` step 1)
+- [ ] M4 — Game packages compile on that runtime
+- [ ] M5 — Boots to menu/level with owner content
+- [ ] M6 — First additional platform target
 - [ ] M5 — Game boots on OldUnreal UE1 with owner-supplied content
 - [ ] M6 — First additional platform target
