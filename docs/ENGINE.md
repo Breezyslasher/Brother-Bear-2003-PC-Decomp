@@ -14,7 +14,7 @@ and the target runtime must match these values.
 | `HGame.u` GUID | `39E3820C4051FD1E3EA99B9C3308B3B2` | UE Explorer |
 | UE1 build family | post-UT UE1 (v80 > stock ~68/69) | header + research |
 | Extraction tool | UE Explorer (UELib) | confirmed reads header |
-| Closest OldUnreal runtime | _TBD_ | HP CoS engine drop, TBD |
+| Closest OldUnreal runtime | **Metallicafan212's HP2 v3.3 engine** (CONFIRMED) | Same KnowWonder v80 family; BB game `.u` files load and run directly. See `docs/RUNBOOK.md`. |
 
 ## Confirmed package inventory (from owner's retail install)
 
