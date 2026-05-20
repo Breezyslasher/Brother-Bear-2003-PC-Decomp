@@ -72,18 +72,59 @@ save anyway.
 
 ## Known broken paths
 
-### A. Main menu → New Game / Load Game — `VerifyPackages` GPF
+### A. Main menu → New Game / Load Game — file not found cascade
 ```
-History: VerifyPackages <- LoadMap <- LocalMapURL <- Browse <- Init <- InitEngine
+Log: NEW GAME 1!
+Log: PrivetDr.unr  -log -verbose -DEVLOG -SAVESLOT=1
+Log: Browse: PrivetDr.unr?Name=Player?Class=HGame.harry?team=255
+Log: LoadMap: PrivetDr.unr...
+Log: Failed to load 'PrivetDr.unr': Can't find file 'PrivetDr.unr'
+Warning: Failed to load 'Level None.MyLevel': Failed to find object 'Level None.MyLevel'
+Critical: VerifyPackages
 ```
-M212's native `VerifyPackages` GPFs when validating `AUTOPLAY.unr`'s
-embedded package dependencies. **Not GUID-fixable by re-saving the map**
-(tried — doesn't help). Root cause requires M212 engine source.
+**Root cause:** M212's menu code (originally HP2) hardcodes
+`PrivetDr.unr` (Privet Drive — Harry Potter's house) as the New Game
+map. Brother Bear has no such file. The engine returns a null Level,
+then `VerifyPackages` null-derefs in native code → GPF.
+
+**Workaround:** copy a BB map to `Maps\PrivetDr.unr`:
+```cmd
+copy "Maps\AspenForest.unr" "Maps\PrivetDr.unr"
+```
+This lets New Game find a real map. The URL still passes
+`Class=HGame.harry` (which BB lacks); the engine remaps gracefully to
+`HGame.Hero` based on observed behavior in other paths.
+
+Earlier hypotheses (GUID mismatch from recompile, `bVerifyPackages`
+config flag) were **wrong** — the real cause was missing file. Found
+via `Game.exe -log -verbose -DEVLOG` exposing the exact URL/error
+sequence above. Lesson: always check the full text log before guessing.
+
+### A2. `Engine.ParticleFX.SetupTrigger` not found — game-side gameplay crash
+```
+Critical: Failed to find function SetupTrigger in WaterSplashSmall
+Critical: Object SalmonRed ..., State State HGame.Salmon.Hopping
+```
+Brother Bear's `Engine.ParticleFX` defines a script function
+`SetupTrigger()` that M212's HP2 `Engine.ParticleFX` doesn't have.
+Triggered whenever a salmon enters its `Hopping` state and spawns a
+`WaterSplashSmall` particle (i.e. **any level with active salmon**).
+This is item #19 on `docs/PORTING_WORKLIST.md`; the paste-ready fix
+lives in `docs/engine_core_port/cleaned_snippets.md`.
+
+**The fix exists but cannot be applied** because M212 doesn't ship
+`Engine\Classes\` source (`.uc`) — only `Engine.u`. The patch must
+either be done by the M212 author and shipped, or by anyone with
+access to M212's Engine source.
 
 Workarounds:
-- **Use Level Select** (primary path, always works)
-- Change `[URL] Map=` in `Default.ini` to a known-good gameplay map
-- Ask M212 Discord for the VerifyPackages bypass
+- Avoid salmon-water levels: `AspenForest`, `SalmonForest`,
+  `Salmon_run`, `SAL_Combat1/2`
+- Safe levels (no salmon mechanic): `AUTOPLAY` (Final Battle),
+  `CavePainting1/2/3`, `AvalancheRun`, `SecretTotemCave`,
+  `ValleyOfFire`, `VOF_Combat1/2`, `IceRun`
+- Ask M212 Discord to add `SetupTrigger()` to their Engine, or share
+  the Engine source so the patch can be applied locally
 
 ### B. Kenai (BearHero) falls and lands — GPF
 ```
